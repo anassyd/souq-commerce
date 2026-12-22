@@ -9,7 +9,7 @@ The user is Egyptian and writes in Egyptian Arabic: reply in Egyptian Arabic, ke
 - `frontend/`: Blade views, Tailwind v4, Alpine.js, Vite. The user wanted two folders. It is **not** a separate app: Laravel renders the views server-side (good for SEO and cPanel). `backend/config/view.php` points at `../frontend/views`. Vite builds into `backend/public/build`, and `@vite(['css/app.css','js/app.js'])` uses paths relative to `frontend/`.
 - `README.md` (Arabic): run locally, deploy to cPanel, turn on gateways.
 - Old Next.js version of the store: `d:\study\souq`, kept for reference. Not decided yet whether to archive or delete it.
-- No git repo yet.
+- Git: `main` on github.com/anassyd/souq-commerce. The first commit there is the old Next.js store (`souq-api/`), replaced in the second commit; it stays in history.
 
 ## Run locally
 ```
